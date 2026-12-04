@@ -4,7 +4,7 @@
 
 Statify adalah aplikasi statistika berbasis web yang ringan, bertampilan modern, dan terinspirasi dari [jamovi](https://www.jamovi.org/). Seluruh aplikasi hanya **satu file HTML**: tanpa instalasi, tanpa server, tanpa internet. Cukup klik dua kali file `statify.html`, lalu aplikasi terbuka di browser.
 
-![Tampilan Statify](docs/screenshot.png)
+![Tampilan Statify](screenshot.png)
 
 ## Daftar isi
 
