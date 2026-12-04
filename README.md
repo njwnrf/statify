@@ -62,20 +62,6 @@ Statify adalah aplikasi statistika berbasis web yang ringan, bertampilan modern,
 - Untuk uji-t dua sampel independen, siapkan satu kolom angka dan satu kolom kelompok yang berisi **tepat dua** nilai berbeda (misalnya `A` dan `B`).
 - Setelah impor, pilihan variabel dan kolom kelompok diatur otomatis. Anda tetap bisa mengubahnya.
 
-## Menjalankan dan membagikan
-
-**Lokal:** unduh repositori, lalu klik dua kali `index.html`.
-
-**Lewat GitHub Pages** (supaya orang lain cukup membuka tautan):
-1. Unggah isi repositori ke GitHub.
-2. Buka **Settings → Pages**.
-3. Pada *Build and deployment*, pilih **Deploy from a branch**, branch `main`, folder `/ (root)`, lalu **Save**.
-4. Tunggu beberapa menit. Alamatnya berbentuk `https://<username>.github.io/<nama-repo>/`.
-
-**Dikirim sebagai file:** kirim `index.html` lewat WhatsApp, email, atau Drive. Penerima cukup membukanya di browser.
-
-**Persyaratan browser:** browser modern versi terbaru (Chrome, Edge, Firefox, Safari). Fitur *Impor Excel* memakai kemampuan dekompresi bawaan browser. Jika browser lama tidak mendukungnya, pakai *Impor CSV* sebagai gantinya.
-
 ## Metode perhitungan
 
 | Hal | Metode |
@@ -116,32 +102,18 @@ Uji-t berpasangan memakai fungsi yang sama dengan uji-t satu sampel (pada selisi
 
 ```
 statify/
-├── index.html                  # Seluruh aplikasi (HTML + CSS + JavaScript dalam satu file)
-├── README.md                   # Dokumen ini
-├── LICENSE                     # Lisensi MIT
+├── statify.html               
+├── README.md               
+├── LICENSE                   
 └── docs/
-    ├── PENJELASAN-FUNGSI.md    # Penjelasan setiap fungsi, untuk pemula
-    └── screenshot.png          # Gambar tampilan aplikasi
+    └── screenshot.png      
 ```
-
-## Dokumentasi kode untuk pemula
-
-Baru belajar membaca kode? Mulai dari **[docs/PENJELASAN-FUNGSI.md](docs/PENJELASAN-FUNGSI.md)**. Dokumen itu menjelaskan peta isi file dan fungsi demi fungsi dengan bahasa sederhana, lengkap dengan contoh dan rumusnya.
 
 ## Berkontribusi
 
 Saran dan perbaikan sangat diterima.
-
-1. *Fork* repositori ini.
-2. Buat cabang baru, misalnya `git checkout -b fitur-anova`.
-3. Ubah `index.html`, lalu buka di browser dan uji dengan data contoh.
-4. Pastikan tidak ada error di *Console* browser (tekan `F12`).
-5. Ajukan *Pull Request* dengan penjelasan singkat apa yang diubah. Jika menambah rumus statistik, sertakan pembanding hasilnya dari R, Python, atau jamovi.
-
 Ide pengembangan berikutnya: ANOVA, regresi linear, chi-square, korelasi Spearman, ekspor hasil analisis ke Excel, dan dukungan impor `.xls`.
 
 ## Lisensi
 
-Dirilis dengan lisensi [MIT](LICENSE). Anda bebas memakai, mengubah, dan membagikannya.
-
-Statify adalah proyek independen dan tidak berafiliasi dengan jamovi.
+Dirilis dengan lisensi [MIT](LICENSE). Statify adalah proyek independen dan tidak berafiliasi dengan jamovi.
