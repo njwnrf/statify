@@ -2,7 +2,7 @@
 
 **Statistics Without the Complexity**
 
-Statify adalah aplikasi statistika berbasis web yang ringan, bertampilan modern, dan terinspirasi dari [jamovi](https://www.jamovi.org/). Seluruh aplikasi hanya **satu file HTML**: tanpa instalasi, tanpa server, tanpa internet. Cukup klik dua kali file `index.html`, lalu aplikasi terbuka di browser.
+Statify adalah aplikasi statistika berbasis web yang ringan, bertampilan modern, dan terinspirasi dari [jamovi](https://www.jamovi.org/). Seluruh aplikasi hanya **satu file HTML**: tanpa instalasi, tanpa server, tanpa internet. Cukup klik dua kali file `statify.html`, lalu aplikasi terbuka di browser.
 
 ![Tampilan Statify](docs/screenshot.png)
 
@@ -47,7 +47,7 @@ Statify adalah aplikasi statistika berbasis web yang ringan, bertampilan modern,
 
 ## Cara memakai
 
-1. Buka `index.html` di browser.
+1. Buka `statify.html` di browser.
 2. Masukkan data dengan salah satu cara berikut:
    - klik **Impor Excel** atau **Impor CSV**;
    - salin sel dari Excel, klik satu sel di tabel (atau sel judul kolom), lalu tempel;
